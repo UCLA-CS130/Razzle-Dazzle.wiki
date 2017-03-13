@@ -40,9 +40,9 @@ Some of the different url's you can test are given below:
     http://127.0.0.1/static/RazzleDazzle.png -> Did we dazzle you yet?
     http://127.0.0.1/status -> a brief of what's been going on back in the hood
 
-## Special features and how to demo them
+# Special features and how to demo them
 
-# Updating config file and not needing to run the web server all over again
+## Updating config file and not needing to run the web server all over again
 * Run the webserver
     ./webserver deploy_config
 * Demo the feature you're about to change, such as the port number.
@@ -51,12 +51,12 @@ Some of the different url's you can test are given below:
 
 We do also handle the possibility that a request gets cut off during the config file change.
 
-# Markdown rendering
+## Markdown rendering
 * Run the webserver
     ./webserver deploy_config
 * Go to: http://127.0.0.1/static/markdown.md
 
-# HTTP Compression
+## HTTP Compression
 * Run the webserver
     ./webserver deploy_config
 * Send a request, say query:
