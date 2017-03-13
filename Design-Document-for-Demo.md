@@ -2,9 +2,6 @@
 ## Here you shall find instructions to demo our code on your local machine
 ### We have it deployed on AWS too, but it is easiest to demo some features on your local machine.
 
-## Preface
-Please accept our sincere apologies for the messy file setup, We should have had separate folders for our files.
-
 Do run the following on the linux VM. 
 
 AWS link: http://ec2-35-161-79-255.us-west-2.compute.amazonaws.com:8020/
