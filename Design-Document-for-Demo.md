@@ -17,7 +17,7 @@ Now, Once you are in the Razzle-Dazzle directory, you can build our web server u
     make coverage //run 
 
 if (built_successfully)  
-  Wow! Congratulations you just built the web server without any compilation issues. Phew!  
+__Wow! Congratulations you just built the web server without any compilation issues. Phew!  
 else{  
   Damn, That's embarrassing! Look for the kid's hiding behind their laptops right now.  
   return false;  
