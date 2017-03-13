@@ -7,7 +7,7 @@ Please accept our sincere apologies for the messy file setup, We should have had
 
 Do run the following on the linux VM. 
 
-AWS link: http://ec2-35-161-79-255.us-west-2.compute.amazonaws.com:8080/
+AWS link: http://ec2-35-161-79-255.us-west-2.compute.amazonaws.com:8020/
 
 Let's begin!
 
